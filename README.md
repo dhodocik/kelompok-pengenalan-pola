@@ -1,6 +1,6 @@
 Mata Kuliah: Pengenalan Pola (SK5C)
 
-Anggota Kelompok:
+Anggota Kelompok: 
 
 Dzaki Eka Perdana (09011282429096)
 Nauval Dutta Muhammad (09011282429082)
