@@ -4,10 +4,10 @@
 **Dosen Pengampu:** Dr. Huda Ubaya, S.T., M.T.
 
 ## Anggota Kelompok
-* **Dzaki Eka Perdana** (09011282429096) — Manajemen Data & `praproses.py`
-* **Nauval Dutta Muhammad** (09011282429082) — Model KNN, Baseline, & Evaluasi
-* **Kgs. M. Ridho Pasha** (09011282429083) — `layanan.py`, `pemantauan.py`, GUI, & Adaptasi
-* **Fandri Ahmad Alfaridzi** (09011282429114) — Uji Roundtrip/Latensi, Analisis Galat, & Laporan
+* **Dzaki Eka Perdana** (09011282429096) 
+* **Nauval Dutta Muhammad** (09011282429082)
+* **Kgs. M. Ridho Pasha** (09011282429083)
+* **Fandri Ahmad Alfaridzi** (09011282429114) 
 
 ## Ringkasan Proyek
 Sistem klasifikasi tingkat kesegaran produk pangan ke dalam 3 kelas (**Segar**, **Kurang Segar**, dan **Busuk**) dengan tahapan:
