@@ -1,0 +1,32 @@
+{
+  "dibuat": "2026-12-16 14:53:40",
+  "python": "3.13.14",
+  "numpy": "2.5.5",
+  "sklearn": "1.10.0",
+  "kelas": [
+    "busuk",
+    "kurang segar",
+    "segar"
+  ],
+  "ukuran_citra": [
+    128,
+    128
+  ],
+  "jumlah_bin": 32,
+  "jumlah_fitur": 192,
+  "parameter_terbaik": {
+    "knn__metric": "manhattan",
+    "knn__n_neighbors": 3,
+    "knn__weights": "distance"
+  },
+  "akurasi_validasi": 0.8964,
+  "akurasi_uji": 0.8776,
+  "ablasi": {
+    "baseline_mayoritas": 0.3333,
+    "rgb_saja": 0.8296,
+    "hsv_saja": 0.9077,
+    "rgb_hsv": 0.8776
+  },
+  "kecerahan_rerata": 168.8522,
+  "kecerahan_std": 24.7304
+}
